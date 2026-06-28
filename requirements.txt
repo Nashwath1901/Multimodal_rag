@@ -1,0 +1,7 @@
+pymupdf
+voyageai
+anthropic
+qdrant-client
+python-dotenv
+pillow
+rank-bm25
